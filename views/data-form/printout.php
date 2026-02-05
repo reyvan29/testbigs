@@ -76,7 +76,7 @@
 <div class="form-subtitle">
     Tanggal Pengkajian : <?= isset($dataForm->tanggal_pengkajian) ? date('d/m/Y', strtotime($dataForm->tanggal_pengkajian)) : '-' ?> &emsp;
     Jam Pengkajian : <?= isset($dataForm->jam_pengkajian) ? date('H:i', strtotime($dataForm->jam_pengkajian)) : '-' ?> &emsp;
-    Klinik : <?= $dataForm->klinik ?? '-' ?>
+    Poliklinik : <?= $dataForm->klinik ?? '-' ?>
 </div>
 
 <div style="border: 1px solid black; padding: 5px; margin-top: 10px;">
